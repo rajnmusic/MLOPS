@@ -77,7 +77,7 @@ jobs: # register the dataset
 
       - name: Install Dependencies
         run: |
-          pip install -r requirements.txt
+          pip install -r tourism_project/requirements.txt
 
       - name: Download Train Test Splits
         uses: actions/download-artifact@v4
