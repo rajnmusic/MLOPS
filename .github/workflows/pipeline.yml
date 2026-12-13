@@ -27,7 +27,7 @@ jobs: # register the dataset
 
       - name: Register Dataset
         run: |
-          python tourism_project/data_registration/register.py
+          python tourism_project/model_building/data_register.py
 
       - name: Upload Registered Dataset
         uses: actions/upload-artifact@v4
