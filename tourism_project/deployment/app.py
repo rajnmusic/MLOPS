@@ -7,7 +7,7 @@ import joblib
 # Load trained model
 model_path = os.path.join(
     os.path.dirname(__file__),
-    "MLOPS/tourism_project/deployment/best_tourism_model_v1.joblib"
+    "tourism_project/deployment/best_tourism_model_v1.joblib"
 )
 
 model = joblib.load(model_path)
